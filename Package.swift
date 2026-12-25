@@ -18,7 +18,7 @@ let package = Package(
         // `TestClock` / `ImmediateClock` that drive the view models' debounces. The product takes the
         // stdlib `Clock` (default `ContinuousClock`) and links nothing of it. No macro plugin anywhere in
         // its tree (swift-concurrency-extras, swift-issue-reporting). Pinned exactly.
-        .package(url: "https://github.com/pointfreeco/swift-clocks.git", exact: "1.1.1"),
+        .package(url: "https://github.com/pointfreeco/swift-clocks.git", exact: "1.1.2"),
     ],
     targets: [
         .executableTarget(
